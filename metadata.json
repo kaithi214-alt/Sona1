@@ -1,0 +1,6 @@
+{
+  "name": "NDSS Digital",
+  "description": "NDSS Digital Ecosystem — Unified platform for NDSS CAFE (Digital & Banking Service Center) and NDSS Digital Growth Agency in Patti, Kaimur (Bhabua), Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

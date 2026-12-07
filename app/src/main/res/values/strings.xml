@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NDSS Digital</string>
+    <string name="cd_ecosystem_hero">NDSS Digital Ecosystem unified platform visual</string>
+    <string name="cd_cafe_banner">NDSS CAFE Digital and Banking Service Center</string>
+    <string name="cd_agency_banner">NDSS Digital Growth Agency AI studio</string>
+    <string name="cd_language_switch">Switch language between English and Hindi</string>
+    <string name="cd_open_menu">Open platform directory</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_ai_assistant">Open NDSS Smart Assistant</string>
+    <string name="cd_send_message">Send message</string>
+</resources>
